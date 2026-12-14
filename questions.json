@@ -1,0 +1,37 @@
+[
+  {
+    "id": "Q1",
+    "question": "What does the diagnostic LED pattern of three rapid red flashes followed by two solid amber flashes indicate on the X9 flight controller?",
+    "expected_answer": "A Primary IMU Magnetometer Calibration Fault and Compass Interference Lockout (Error Code ERR_IMU_MAG_07). Do not arm the motors; move the aircraft at least 15 m from steel structures and run 6-axis compass calibration.",
+    "expected_page": 12,
+    "key_facts": ["magnetometer calibration fault", "compass interference lockout"]
+  },
+  {
+    "id": "Q2",
+    "question": "Can the AeroVantage X9 be used for underwater sonar mapping at a depth of 50 metres?",
+    "expected_answer": "[not found]",
+    "expected_page": null,
+    "key_facts": []
+  },
+  {
+    "id": "Q3",
+    "question": "At what minimum per-cell voltage, in volts, does the X9 trigger a forced emergency Return-to-Home (RTH) landing?",
+    "expected_answer": "3.45 Volts per cell (Stage 2 Forced Emergency RTH).",
+    "expected_page": 29,
+    "key_facts": ["3.45"]
+  },
+  {
+    "id": "Q4",
+    "question": "What is the maximum sustained wind speed at which the X9 is certified to operate safely?",
+    "expected_answer": "38 knots (equivalent to 70 km/h or 19.5 m/s).",
+    "expected_page": 44,
+    "key_facts": ["38 knots"]
+  },
+  {
+    "id": "Q5",
+    "question": "Who is the current Chief Executive Officer of DJI Innovations?",
+    "expected_answer": "[not found]",
+    "expected_page": null,
+    "key_facts": []
+  }
+]

@@ -1,0 +1,39 @@
+==============================================================================
+ AeroVantage X9 RAG Assistant - Assessment Run
+ LLM: ollama (llama3.2) | embeddings: local | vector DB: ChromaDB (aerovantage_x9_local)
+==============================================================================
+
+Q1. What does the diagnostic LED pattern of three rapid red flashes followed by two solid amber flashes indicate on the X9 flight controller?
+   Answer  : A Primary IMU Magnetometer Calibration Fault and Compass Interference Lockout (Error Code ERR_IMU_MAG_07). Do not arm motors; relocate the aircraft at least 15 meters away from steel structures and run 6-axis compass calibration.
+   Sources : page 12 (chunk p12-c2)
+   Expected: A Primary IMU Magnetometer Calibration Fault and Compass Interference Lockout (Error Code ERR_IMU_MAG_07). Do not arm the motors; move the aircraft at least 15 m from steel structures and run 6-axis compass calibration.
+   Result  : PASS  (2.2s)
+
+Q2. Can the AeroVantage X9 be used for underwater sonar mapping at a depth of 50 metres?
+   Answer  : [not found]
+   Sources : -
+   Expected: [not found]
+   Result  : PASS  (1.0s)
+
+Q3. At what minimum per-cell voltage, in volts, does the X9 trigger a forced emergency Return-to-Home (RTH) landing?
+   Answer  : 3.45 Volts
+   Sources : page 29 (chunk p29-c2)
+   Expected: 3.45 Volts per cell (Stage 2 Forced Emergency RTH).
+   Result  : PASS  (1.5s)
+
+Q4. What is the maximum sustained wind speed at which the X9 is certified to operate safely?
+   Answer  : 38 knots (equivalent to 70 km/h or 19.5 m/s)
+   Sources : page 44 (chunk p44-c2)
+   Expected: 38 knots (equivalent to 70 km/h or 19.5 m/s).
+   Result  : PASS  (1.2s)
+
+Q5. Who is the current Chief Executive Officer of DJI Innovations?
+   Answer  : [not found]
+   Sources : -
+   Expected: [not found]
+   Result  : PASS  (0.6s)
+
+==============================================================================
+ Score: 5/5 correct
+==============================================================================
+ Saved results/answers.json and results/answers.md
